@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tyler Case's coding portfolio, featuring programming projects, skills, and development process.">
+    <title>Tyler Case | Coding Portfolio</title>
+
+    <!-- CSS will be added in style.css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Orbitron heading font and Arial fallback/body font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="logo" href="index.html" aria-label="Tyler Case Coding Portfolio home">
+                <img src="images/logo.png" alt="Tyler Case coding portfolio logo">
+            </a>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="process.html">Process</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="welcome-heading">
+            <h1 id="welcome-heading">Welcome to My Coding Portfolio</h1>
+            <p>
+                Hi, I'm Tyler. I enjoy coding, learning new technologies, and building
+                projects that turn ideas into useful solutions. Explore my portfolio
+                to see what I've created and what I've learned along the way.
+            </p>
+        </section>
+
+        <section class="home-feature-images" aria-label="My interests">
+            <figure class="feature-card">
+                <img src="images/coding.jpg" alt="Computer screen displaying programming code">
+                <figcaption>Programming and Technology</figcaption>
+            </figure>
+
+            <figure class="feature-card">
+                <img src="images/gaming.jpg" alt="Video game controller">
+                <figcaption>Gaming and Creative Projects</figcaption>
+            </figure>
+        </section>
+
+        <section class="home-actions" aria-label="Explore the portfolio">
+            <a class="action-link projects-link" href="projects.html">
+                View My Projects
+            </a>
+            <a class="action-link process-link" href="process.html">
+                See My Development Process
+            </a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year">2026</span> Tyler Case</p>
+        <a href="mailto:your-email@example.com">Contact Me</a>
+    </footer>
+</body>
+</html>
