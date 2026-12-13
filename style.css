@@ -27,9 +27,9 @@ body {
 a { color: inherit; }
 .site-header { position: sticky; top: 0; z-index: 10; background: rgba(8, 13, 29, .86); border-bottom: 1px solid var(--line); backdrop-filter: blur(18px); }
 .header-content { width: min(1120px, calc(100% - 2rem)); margin: auto; min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-.logo img { display: block; width: 58px; height: 58px; object-fit: cover; border-radius: 12px; }
+.logo img { display: block; width: 58px; height: 58px; object-fit: cover; border-radius: 2px; }
 .main-navigation ul { display: flex; list-style: none; gap: .45rem; padding: 0; margin: 0; }
-.main-navigation a { display: block; padding: .65rem .9rem; color: var(--muted); text-decoration: none; border-radius: 8px; font-weight: 600; transition: .2s ease; }
+.main-navigation a { display: block; padding: .65rem .9rem; color: var(--muted); text-decoration: none; border-radius: 2px; font-weight: 600; transition: .2s ease; }
 .main-navigation a:hover, .main-navigation a[aria-current='page'] { color: white; background: rgba(85, 184, 255, .13); }
 
 main { width: min(1120px, calc(100% - 2rem)); margin: auto; }
@@ -40,11 +40,11 @@ h1 { max-width: 780px; margin: 0 auto 1.3rem; font-size: clamp(2.2rem, 7vw, 5.2r
 h2 { font-size: clamp(1.45rem, 3vw, 2.2rem); }
 .hero p { max-width: 680px; margin: 0 auto; color: var(--muted); font-size: 1.08rem; }
 .home-feature-images, .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-.feature-card, .content-card, .project-card { margin: 0; overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+.feature-card, .content-card, .project-card { margin: 0; overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: 2px; box-shadow: var(--shadow); }
 .feature-card img { width: 100%; height: 230px; display: block; object-fit: cover; }
 .feature-card figcaption { padding: 1rem 1.25rem; font-weight: 700; }
 .home-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; padding: 2.5rem 0 5rem; }
-.action-link { padding: .85rem 1.3rem; border: 1px solid var(--blue); border-radius: 9px; color: white; text-decoration: none; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s; }
+.action-link { padding: .85rem 1.3rem; border: 1px solid var(--blue); border-radius: 2px; color: white; text-decoration: none; font-weight: 700; transition: transform .2s, box-shadow .2s, background .2s; }
 .action-link:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(85, 184, 255, .25); background: rgba(85, 184, 255, .14); }
 .process-link { border-color: var(--purple); }
 .report-link { border-color: var(--cyan); }
@@ -55,7 +55,7 @@ h2 { font-size: clamp(1.45rem, 3vw, 2.2rem); }
 .project-card h2 { margin-top: 0; color: var(--blue); font-size: 1.25rem; }
 .project-card p, .content-card p, .content-card li { color: var(--muted); }
 .tag-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.2rem 0 0; list-style: none; }
-.tag-list li { padding: .3rem .6rem; color: var(--cyan); border: 1px solid rgba(114, 245, 229, .3); border-radius: 999px; font-size: .8rem; }
+.tag-list li { padding: .3rem .6rem; color: var(--cyan); border: 1px solid rgba(114, 245, 229, .3); border-radius: 2px; font-size: .8rem; }
 .content-card { padding: 1.5rem; }
 .content-card h2 { color: var(--purple); font-size: 1.3rem; }
 .process-steps { display: grid; gap: 1rem; padding-bottom: 5rem; }
@@ -65,7 +65,7 @@ h2 { font-size: clamp(1.45rem, 3vw, 2.2rem); }
 .report-content p { color: var(--muted); }
 .report-content a { color: var(--cyan); }
 .step { display: grid; grid-template-columns: 64px 1fr; gap: 1.2rem; align-items: start; }
-.step-number { display: grid; place-items: center; width: 56px; height: 56px; border: 1px solid var(--blue); border-radius: 50%; color: var(--blue); font-family: Orbitron, sans-serif; font-weight: 700; }
+.step-number { display: grid; place-items: center; width: 56px; height: 56px; border: 1px solid var(--blue); border-radius: 2px; color: var(--blue); font-family: Orbitron, sans-serif; font-weight: 700; }
 .step h2 { margin-top: .2rem; }
 .site-footer { display: flex; justify-content: space-between; gap: 1rem; width: min(1120px, calc(100% - 2rem)); margin: auto; padding: 1.5rem 0; color: var(--muted); border-top: 1px solid var(--line); font-size: .9rem; }
 .site-footer a { color: var(--cyan); }
