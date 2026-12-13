@@ -73,3 +73,10 @@ h2 { font-size: clamp(1.45rem, 3vw, 2.2rem); }
   .feature-card img { height: 190px; }
   .site-footer { flex-direction: column; text-align: center; align-items: center; }
 }
+
+
+/* Client report */
+.report-section { margin: 0 0 1.5rem; padding: 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+.report-section h2 { margin-top: 0; color: var(--blue); }
+.report-section p { color: var(--muted); }
+.report-section a { color: var(--cyan); }
